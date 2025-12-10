@@ -1,0 +1,23 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.trashboxbobylev.fastbrush.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "BrushItemMixin",
+    "BrushableBlockEntityMixin"
+  ],
+  "client": [
+    "ItemInHandRendererMixin"
+  ],
+  "server": [],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  },
+  "mixinextras": {
+    "minVersion": "0.5.0"
+  }
+}
